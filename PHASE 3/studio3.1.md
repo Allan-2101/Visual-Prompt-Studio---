@@ -1,1 +1,10 @@
-Phase 3
+Visual Prompt Studio Assignment 3.1
+
+1.- Art as Divine Power: Temple Mural of the gods.
+
+Create an Ancient Egyptian temple mural containing the ancient gods of Egypt, Horus, Seth, Ra, Sekhmet, Anubis, Sut, Khepri, Seshat, Taweret and Ammit conducting their respective duties with additional drawings that represent their role or animal associated with them. Its design should be inspired on the painted reliefs of the pyramids of Giza. Egyptians had a lot of different gods and they both loved and feared them, always acknowledging their divinity, hence why they always portraited themselves smaller while next to the gods. Temple Murals recorded History, honor to gods and helped to guide souls in the afterlife; specifically, temple ones usually depicted pharaohs making offerings to maintain cosmic balance. The image should relatively rough since it’s made out of limestone among granite, 100 years old so it should have a bit of wear, but pigments should still be highly noticeable.
+
+2.- Art and the Afterlife: Sculpture of Osiris the god of the Afterlife, ruler and judge of the underworld.
+
+Create and image of an Ancient Egyptian Sculpture of the Egyptian god Osiris judging a soul’s heart in the afterlife using the scales of truth and the feather of Ma’at. In Egyptian Mythology whenever someone died, after the journey with Anubis through the Duat, they needed to face Judgment in front of 42 divine judges and other gods. If your heart was full of sin it would overweight against the feather and your soul would be devoured by Ammit, if your heart was of equal weight or lifted above the feather of truth you would be presented to Osiris’s throne by Horus and granted entrance to the field of reeds (paradise). The sculpture should be inspired on “Khafre with the Falcon God Horus” using limestone, granite, diorite, and sandstone however they fit best since those were the primary materials used at the time, additionally make it look like a big one piece sculpture being displayed in a museum. 
+
